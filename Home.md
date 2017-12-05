@@ -1,4 +1,6 @@
 
-**[Guidelines for reviewers](https://github.com/o2r-project/agile-2017/wiki/Guidelines-for-reviewers)**
+# 2017 workshop
 
-**[Review process](https://github.com/o2r-project/agile-2017/wiki/Review-process)**
+[Guidelines for reviewers](https://github.com/o2r-project/reproducible-agile/wiki/Guidelines-for-reviewers-(2017))
+
+[Review process](https://github.com/o2r-project/agile-2017/wiki/Review-process-(2017))
